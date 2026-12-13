@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5B0E1E">
+<title>Radar Tributario JVS</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Radar Tributario">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://script.google.com">
+<style>
+  :root{--fondo:#F6F2F2;--txt:#1C1C1C;--sec:#5A5052;--borde:rgba(91,14,30,.12);--tarjeta:rgba(255,255,255,.78)}
+  @media (prefers-color-scheme: dark){:root{--fondo:#161112;--txt:#F1E9E4;--sec:#BDB1AC;--borde:rgba(255,255,255,.10);--tarjeta:rgba(36,28,30,.78)}}
+  html,body{margin:0;height:100%;background:var(--fondo);color:var(--txt);font-family:Inter,'Segoe UI',Roboto,Arial,sans-serif}
+  body{display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;
+    background:radial-gradient(60% 50% at 20% 15%,rgba(91,14,30,.16),transparent 70%),radial-gradient(50% 45% at 85% 90%,rgba(217,169,63,.14),transparent 70%),var(--fondo)}
+  .tarjeta{max-width:420px;width:100%;text-align:center;padding:30px 26px 26px;border-radius:24px;background:var(--tarjeta);
+    border:1px solid var(--borde);box-shadow:0 18px 50px rgba(58,8,18,.14)}
+  .icono{display:block;width:132px;height:132px;margin:0 auto 16px;border-radius:30px;box-shadow:0 14px 34px rgba(58,8,18,.35),0 0 0 1px rgba(217,169,63,.25)}
+  h1{font-size:20px;font-weight:700;margin:0 0 6px;letter-spacing:-.01em}
+  p{font-size:14px;line-height:1.55;color:var(--sec);margin:0 0 18px}
+  .espera{height:3px;border-radius:3px;background:var(--borde);overflow:hidden;margin:4px auto 0;width:160px}
+  .espera i{display:block;height:100%;width:40%;border-radius:3px;background:linear-gradient(90deg,#F6DC8C,#B5852A);animation:va 1.2s ease-in-out infinite}
+  @keyframes va{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+  .boton{display:inline-block;padding:12px 24px;border-radius:24px;background:#5B0E1E;color:#fff;font-weight:600;font-size:14.5px;text-decoration:none;margin-top:14px}
+</style>
+</head>
+<body>
+  <div class="tarjeta">
+    <img class="icono" src="icono-512.png" alt="Radar Tributario JVS" width="132" height="132">
+    <h1>Radar Tributario</h1>
+    <p>Abriendo el radar…</p>
+    <div class="espera"><i></i></div>
+    <a class="boton" id="abrir" href="https://script.google.com/a/macros/jvsasesoria.com/s/AKfycbzpRRvZEqgKod8drbyD5YJDw3ceFFFkROGIV2l-8ktXKUhlUl4tdnY0IdlfwtAc56tx/exec">Abrir Radar Tributario</a>
+  </div>
+<script>
+  // Va directo a la app de Apps Script: es lo más rápido en tablet, celular y computador.
+  var APP = 'https://script.google.com/a/macros/jvsasesoria.com/s/AKfycbzpRRvZEqgKod8drbyD5YJDw3ceFFFkROGIV2l-8ktXKUhlUl4tdnY0IdlfwtAc56tx/exec';
+  location.replace(APP + (location.search || ''));
+</script>
+</body>
+</html>
